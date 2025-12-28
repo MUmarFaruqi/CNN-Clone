@@ -1,0 +1,7 @@
+{
+  "name": "Global News Pulse",
+  "description": "A dynamic, CNN-inspired news platform featuring breaking stories, category-specific coverage, and AI-powered article summaries using Gemini grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
